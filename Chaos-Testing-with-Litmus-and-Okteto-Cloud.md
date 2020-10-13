@@ -1,5 +1,3 @@
-# Chaos Testing with Litmus and Okteto Cloud
-
 ## Deploy Chaos Testing Environment:
 
 First step is to configure the enviroment, all the necesary elements for start chaos testing. You can choose to do it form this repo or to do it manually.
